@@ -1,0 +1,32 @@
+Phase 0 discovery record | 2026-11-28
+
+Product question
+Can an existing Windows PC and Android phone achieve smoother gameplay at comparable recording quality than the best local recorder available on that PC?
+
+Working decisions
+1. Compare against OBS x264 and all usable local hardware encoders. Keep no-recording and minimal local-encoder controls.
+2. Start with single-display, 8-bit SDR, silent 1280x720 at 30 fps. This isolates the cost of moving pixels. Audio sync remains a later release gate.
+3. Test raw NV12 and encoded packet reuse independently. Treat lightweight compression as a conditional third experiment. Defer production stack, minimum OS versions and automatic mode selection.
+4. Use an existing data cable and consenting test devices. No hardware purchase or game injection required.
+
+Evidence and constraints
+Raw NV12 requires 12 bits/pixel: 331.776 Mb/s at 720p30, 663.552 Mb/s at 720p60. USB 2.0 High-Speed signalling is 480 Mb/s. Connector shape does not establish link speed. Performance on the intended equipment is unmeasured.
+Windows capture: https://learn.microsoft.com/en-us/windows/uwp/audio-video-camera/screen-capture
+GPU surfaces: https://learn.microsoft.com/en-us/windows/win32/direct3ddxgi/desktop-dup-api
+USB ratings: https://www.usb.org/sites/default/files/usb_type-c_language_product_and_packaging_guidelines_20230320.pdf
+Android encoder input: https://developer.android.com/reference/android/media/MediaCodec
+Hardware-encoder baseline: https://obsproject.com/kb/hardware-encoding
+
+Open questions
+Which PCs genuinely lose frame-time stability under their best available local recording configuration? How much of the penalty is capture, conversion, readback, encode or disk activity?
+Can the actual link sustain payload with a 25% margin under game load? Can the phone feed its encoder, preserve color and finish a playable file for an hour?
+Does a measured win survive comparison at matched quality and appear on a second independently configured device pair?
+If raw loses, does downstream phone recording or streaming relieve a specific host bottleneck? Would users value this enough to pair a second device?
+
+Proposed decision gate (targets, no measured results)
+On a reproducible target workload, seek at least 10% lower p99 game frame time than the best acceptable-quality local baseline, beyond repeat-run variability, below 0.5% missed recording frames, and stable one-hour recording with playable output. Replicate before generalizing.
+
+Phase 1A | 2026-11-28 | In progress
+Verified Ryzen 7 1700, 8 cores / 16 logical processors; 2 x 8 GiB, firmware-reported configured speed 3000; Windows 10 Pro x64 build 19045; GT 730 device 10DE:1287 with 4096 MiB and driver 475.14; reported display mode 1920x1080 at 60 Hz. GPU memory technology unverified. WGC support query returned True in host context; live acquisition untested.
+Installed FFmpeg 9.0.2 failed to initialize H.264 NVENC (API 13.1 required, 11.1 reported). Classify this tool/driver pairing as unusable. Compatible-client probe pending; hardware status unknown. No driver change justified by this test.
+Phone identification, declared AVC encoder capabilities and negotiated current USB speed pending. Preserve Phase 0 gates and Phase 1A-F ordering. No performance conclusions.

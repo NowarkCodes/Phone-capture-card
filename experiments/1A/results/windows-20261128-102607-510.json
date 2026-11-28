@@ -1,0 +1,35 @@
+﻿{
+    "collected":  "2026-11-28T10:26:07.5427843+05:30",
+    "os":  {
+               "Caption":  "Microsoft Windows 10 Pro",
+               "BuildNumber":  "19045",
+               "OSArchitecture":  "64-bit"
+           },
+    "cpu":  {
+                "Name":  "AMD Ryzen 7 1700 Eight-Core Processor          ",
+                "NumberOfCores":  8,
+                "NumberOfLogicalProcessors":  16
+            },
+    "gpu":  [
+                {
+                    "Name":  "NVIDIA GeForce GT 730",
+                    "DriverVersion":  "30.0.14.7514",
+                    "CurrentHorizontalResolution":  1920,
+                    "CurrentVerticalResolution":  1080,
+                    "CurrentRefreshRate":  60,
+                    "HardwareId":  "VEN_10DE\u0026DEV_1287\u0026SUBSYS_730B19DA\u0026REV_A1"
+                }
+            ],
+    "memory":  [
+                   {
+                       "Capacity":  8589934592,
+                       "ConfiguredClockSpeed":  3000
+                   },
+                   {
+                       "Capacity":  8589934592,
+                       "ConfiguredClockSpeed":  3000
+                   }
+               ],
+    "wgcSupported":  true,
+    "systemDriveFreeBytes":  263533903872
+}

@@ -1,0 +1,3 @@
+Collect from the interactive Windows desktop. Use the same physical phone, data cable, port and USB function for all link evidence. Record any changes as a new observation.
+Scope: inventory and capability checks. Phase 0 initial video target: silent 1280x720, 30 fps, 8-bit SDR. No performance benchmark in this stage.
+Per-stage layout: src for runnable probes, config for conditions, results for observations, logs for diagnostic output. Project decisions live in discovery-log.txt.

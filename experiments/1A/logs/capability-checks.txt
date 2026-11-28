@@ -1,0 +1,10 @@
+Host audit, 2026-11-28. Selected diagnostic output.
+nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv
+NVIDIA GeForce GT 730, 4096 MiB, 475.14
+
+ffmpeg -hide_banner -loglevel error -f lavfi -i color=size=1280x720:rate=30 -frames:v 3 -c:v h264_nvenc -f null NUL
+FFmpeg 9.0.2. Driver does not support the required nvenc API version. Required: 13.1 Found: 11.1
+Exit -40. No packets emitted. Silicon capability unresolved.
+
+WGC IsSupported: resource error inside restricted process, True on host.
+No present WPD-class device returned. This query cannot exclude other Android USB functions.
