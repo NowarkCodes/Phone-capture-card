@@ -30,3 +30,6 @@ Phase 1A | 2026-11-28 | In progress
 Verified Ryzen 7 1700, 8 cores / 16 logical processors; 2 x 8 GiB, firmware-reported configured speed 3000; Windows 10 Pro x64 build 19045; GT 730 device 10DE:1287 with 4096 MiB and driver 475.14; reported display mode 1920x1080 at 60 Hz. GPU memory technology unverified. WGC support query returned True in host context; live acquisition untested.
 Installed FFmpeg 9.0.2 failed to initialize H.264 NVENC (API 13.1 required, 11.1 reported). Classify this tool/driver pairing as unusable. Compatible-client probe pending; hardware status unknown. No driver change justified by this test.
 Phone identification, declared AVC encoder capabilities and negotiated current USB speed pending. Preserve Phase 0 gates and Phase 1A-F ordering. No performance conclusions.
+
+Phase 1A update | 2026-11-28
+Owner identified Infinix GT 20 Pro X6871, XOS 15.1.2.180, 8 GB physical RAM and about 66 GB available storage. See HARDWARE_INVENTORY.md for the full device-settings transcription. Infinix specifies Dimensity 8200 Ultimate, Mali-G610 MC6, Wi-Fi 6, USB-C with OTG and rear-camera 4K60. Base-chip codec directions and limitations documented in research/x6871.md. Keep existing phone as a candidate. OS/API, MediaCodec exposure, current USB speed and sustained behavior await device evidence. Retain Phase 0 objectives and gates.

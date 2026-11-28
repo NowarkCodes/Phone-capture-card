@@ -1,0 +1,37 @@
+# Private machine and signing material
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+local.properties
+secrets/
+credentials/
+private/
+# Raw diagnostics and recordings; selectively stage reviewed summaries
+experiments/*/logs/*
+experiments/*/results/*
+*.mp4
+*.mkv
+*.mov
+*.yuv
+*.raw
+*.pcap*
+*.etl
+*.dmp
+*.trace
+*.log
+# Generated tooling and local state
+.gradle/
+.idea/
+.vs/
+.vscode/
+build/
+out/
+node_modules/
+platform-tools/
+*.apk
+*.tmp
